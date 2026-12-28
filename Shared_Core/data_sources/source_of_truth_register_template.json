@@ -1,0 +1,18 @@
+{
+  "description": "Template only. Populate and approve source priority by data category before production processing.",
+  "sources": [],
+  "required_fields": [
+    "source_id",
+    "data_category",
+    "source_name",
+    "location_or_connection_reference",
+    "data_owner",
+    "authoritative_for",
+    "priority_order",
+    "refresh_method",
+    "last_verified_at",
+    "approved_by",
+    "status"
+  ],
+  "conflict_rule": "Compare sources, preserve each source value, log discrepancies, apply only an approved source-priority rule, and escalate unresolved conflicts."
+}

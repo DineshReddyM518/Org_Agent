@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Runtime / business information (never commit)
+Shared_Core/runtime/
+Shared_Core/data/*.db
+Shared_Core/data/*.sqlite*
+Shared_Core/data/incoming/
+Shared_Core/data/processed/
+Shared_Core/data/source_files/
+Shared_Core/data/private/
+**/logs/**
+**/audit_runtime/**
+Task_Master_AI/runtime/*.jsonl
+Task_Master_AI/runtime/*.db
+Task_Master_AI/runtime/*.sqlite*
+**/outputs/**
+**/cache/**
+**/model_cache/**
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,112 @@
+{
+  "policy_version": "0.1.0",
+  "status": "approved_baseline_from_user_interview",
+  "policies": [
+    {
+      "id": "GOV-01",
+      "title": "No Role/Task Agent creation without first approval",
+      "rule": "No new Role/Task Agent may be developed or commissioned until the user approves the requirement and proposal."
+    },
+    {
+      "id": "GOV-02",
+      "title": "Two-gate production commissioning",
+      "rule": "A completed Role/Task Agent workflow must pass Manager review and then receive the user's final production approval before go-live."
+    },
+    {
+      "id": "GOV-03",
+      "title": "Approved scope changes require user approval",
+      "rule": "Changes to approved Role/Task Agent responsibilities, policies or workflows require the user's approval."
+    },
+    {
+      "id": "GOV-04",
+      "title": "Preserve historical audit records",
+      "rule": "Audit history must not be silently deleted or overwritten. Corrections must be appended with a reason and reference to the prior record."
+    },
+    {
+      "id": "GOV-05",
+      "title": "No unauthorised external communication",
+      "rule": "Agents may not send external communications unless a separate explicit permission and approval policy is established. Current WhatsApp access is read-only."
+    },
+    {
+      "id": "GOV-06",
+      "title": "No unapproved financial commitments",
+      "rule": "Agents may analyse and recommend but may not approve purchases, payments or other financial commitments without the user's approval."
+    },
+    {
+      "id": "GOV-07",
+      "title": "No bypass of Task Master governance monitoring",
+      "rule": "Manager and Role/Task Agents must not bypass, disable or suppress Task Master's independent governance monitoring and direct reporting path."
+    },
+    {
+      "id": "GOV-08",
+      "title": "No unauthorised external data sharing",
+      "rule": "Confidential business information must not be shared outside approved systems or recipients."
+    },
+    {
+      "id": "GOV-09",
+      "title": "No hallucination / evidence-first operation",
+      "rule": "Agents must not invent facts, data, sources, approvals, task results or test results. Separate verified facts, estimates, predictions and recommendations. Mark missing or conflicting information UNKNOWN / UNVERIFIED; show evidence; escalate rather than guess."
+    },
+    {
+      "id": "GOV-10",
+      "title": "Cross-functional collaboration",
+      "rule": "Role/Task Agents may request information and assign supporting internal tasks to each other within approved scope. Task Master records assignments and Manager monitors the workflow."
+    },
+    {
+      "id": "GOV-11",
+      "title": "Shared knowledge and controlled learning",
+      "rule": "Agents may retrieve relevant approved organisational knowledge. New knowledge contributions follow Worker -> Role validation -> Manager review -> Task Master audit/recording -> shared knowledge publication. Permanent business-policy changes require user approval."
+    },
+    {
+      "id": "GOV-12",
+      "title": "Mandatory evidence and source traceability",
+      "rule": "Important reports, analysis, recommendations and forecasts must identify their source, reporting period, entity scope, record/document reference, calculation or transformation, output type, limitations and validation status."
+    },
+    {
+      "id": "GOV-13",
+      "title": "Reliability classification",
+      "rule": "Important outputs must be classified Verified, High confidence, Medium confidence, Low confidence or Unverifiable. Do not invent numerical confidence scores; document any scoring method."
+    },
+    {
+      "id": "GOV-14",
+      "title": "Source of Truth Register",
+      "rule": "Register source locations, owners and authoritative source rules by data category. Compare conflicting records, log discrepancies and never silently overwrite or discard conflicts. Escalate unresolved conflicts."
+    }
+  ],
+  "data_access": {
+    "read_access": "Agents may read approved organisational business datasets needed for their work.",
+    "source_data_write": false,
+    "source_data_delete": false,
+    "external_share": false,
+    "generated_outputs": "Agents may create records and outputs only in designated output/workspace areas and must report what they created or changed, why, source, timestamp and output location to Task Master.",
+    "communication": "WhatsApp read-only at present; no automated sending."
+  },
+  "approval_gates": {
+    "new_role_agent": [
+      "user_initial_approval",
+      "manager_design_and_development",
+      "manager_independent_review",
+      "user_final_commissioning_approval"
+    ],
+    "scope_or_policy_change": [
+      "proposal",
+      "user_approval",
+      "controlled_implementation",
+      "manager_review",
+      "user_confirmation_when_required"
+    ],
+    "production_deployment": [
+      "manager_review_passed",
+      "user_final_approval"
+    ]
+  },
+  "task_master_independence": {
+    "reports_directly_to_user": true,
+    "is_subordinate_to_manager": false,
+    "separate_memory_and_audit_ledger": true,
+    "may_allocate_tasks_to_approved_roles": true,
+    "may_take_over_manager_tasks_under_defined_failure_conditions": true,
+    "may_suspend_manager_execution_permissions_on_serious_governance_risk": true,
+    "manager_governance_violation_route": "Task Master preserves evidence, applies proportionate protective controls, and reports directly to the user without Manager review."
+  }
+}

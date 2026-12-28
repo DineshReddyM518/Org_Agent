@@ -1,0 +1,22 @@
+{
+  "statuses": [
+    "PROPOSED",
+    "ROLE_VALIDATED",
+    "MANAGER_REVIEWED",
+    "APPROVED",
+    "REJECTED",
+    "SUPERSEDED"
+  ],
+  "required_metadata": [
+    "record_id",
+    "title",
+    "category",
+    "source_reference",
+    "created_by_agent",
+    "created_at",
+    "version",
+    "review_status",
+    "review_history",
+    "limitations"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "statuses": [
+    "NEW",
+    "ASSIGNED",
+    "IN_PROGRESS",
+    "SUBMITTED",
+    "ROLE_REVIEWED",
+    "MANAGER_REVIEWED",
+    "AWAITING_USER_APPROVAL",
+    "COMPLETED",
+    "REJECTED_REWORK"
+  ],
+  "priorities": {
+    "P1": "Critical – immediate attention and escalation",
+    "P2": "High – urgent business impact",
+    "P3": "Normal – routine operational work",
+    "P4": "Low – improvement or future enhancement"
+  },
+  "task_entry_sources": [
+    "USER_DIRECT_INSTRUCTION",
+    "MANAGER_PLANNING",
+    "ROLE_AGENT_REQUEST",
+    "SCHEDULED_ACTIVITY",
+    "DATA_TRIGGER",
+    "COMMUNICATION_OR_FILE_INPUT",
+    "TASK_MASTER_GOVERNANCE_MONITORING"
+  ],
+  "review_frequency": {
+    "daily": "Sales/store monitoring, attendance/manpower, morning priority and evening summary",
+    "weekly": "Business performance, buying/inventory, agent performance",
+    "monthly": "Organisation and agent review",
+    "yearly": "Business review",
+    "immediate": "Critical alerts"
+  },
+  "note": "A task cannot be marked complete until all applicable role, manager and user approvals are recorded. User approval is required only where the approved policy or task type requires it."
+}

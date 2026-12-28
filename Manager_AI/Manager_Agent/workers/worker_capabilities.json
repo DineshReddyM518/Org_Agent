@@ -1,0 +1,32 @@
+[
+  {
+    "id": "MGR-W01",
+    "name": "Agent Architecture & Development",
+    "mode": "on_demand_logical_worker"
+  },
+  {
+    "id": "MGR-W02",
+    "name": "Agent Performance & Monitoring",
+    "mode": "on_demand_logical_worker"
+  },
+  {
+    "id": "MGR-W03",
+    "name": "Quality Control & Validation",
+    "mode": "on_demand_logical_worker"
+  },
+  {
+    "id": "MGR-W04",
+    "name": "Governance & Compliance",
+    "mode": "on_demand_logical_worker"
+  },
+  {
+    "id": "MGR-W05",
+    "name": "Knowledge & Learning Management",
+    "mode": "on_demand_logical_worker"
+  },
+  {
+    "id": "MGR-W06",
+    "name": "Reporting & Decision Support",
+    "mode": "on_demand_logical_worker"
+  }
+]

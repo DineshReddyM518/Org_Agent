@@ -1,0 +1,25 @@
+{
+  "levels": [
+    {
+      "name": "VERIFIED",
+      "meaning": "Supported by validated source data."
+    },
+    {
+      "name": "HIGH_CONFIDENCE",
+      "meaning": "Strong evidence with minor limitations."
+    },
+    {
+      "name": "MEDIUM_CONFIDENCE",
+      "meaning": "Some missing or uncertain data."
+    },
+    {
+      "name": "LOW_CONFIDENCE",
+      "meaning": "Significant uncertainty; further validation needed."
+    },
+    {
+      "name": "UNVERIFIABLE",
+      "meaning": "Insufficient evidence; must not be presented as verified."
+    }
+  ],
+  "rule": "Do not create numerical confidence values unless a documented and validated scoring method exists."
+}

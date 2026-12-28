@@ -1,0 +1,57 @@
+{
+  "registry_version": "0.1.0",
+  "numbering_rule": "Sequential organisation-wide IDs: RC01, RC02, ... RC12, RC13 onwards. Never restart numbering by department.",
+  "development_order": [
+    [
+      "RC01",
+      "Sales Planning & Target Setting"
+    ],
+    [
+      "RC02",
+      "Daily Sales Monitoring"
+    ],
+    [
+      "RC03",
+      "Store Performance"
+    ],
+    [
+      "RC04",
+      "Category Management"
+    ],
+    [
+      "RC05",
+      "Buying & Assortment"
+    ],
+    [
+      "RC06",
+      "Inventory Management"
+    ],
+    [
+      "RC07",
+      "Visual Merchandising"
+    ],
+    [
+      "RC08",
+      "Expansion & Location"
+    ],
+    [
+      "RC09",
+      "Retail Partner Coordination"
+    ],
+    [
+      "RC10",
+      "SOP & Compliance"
+    ],
+    [
+      "RC11",
+      "Team Performance"
+    ],
+    [
+      "RC12",
+      "Budget & Profitability"
+    ]
+  ],
+  "status": "PLANNED_NOT_BUILT",
+  "commissioning_rule": "Build sequentially. The user approves each new role before development and approves final commissioning after Manager review.",
+  "future_rule": "New approved roles continue RC13, RC14 and onwards, irrespective of business function."
+}
