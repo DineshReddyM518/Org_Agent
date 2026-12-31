@@ -1,0 +1,13 @@
+{
+  "status": "APPROVED_BY_USER",
+  "note": "Approved allocation weights for RC01 Sales Planning & Target Setting. Weights are relative and are normalised by the allocation worker. Sum = 1.0.",
+  "weights": {
+    "prior_year_sales": 0.4,
+    "recent_3m_avg": 0.3,
+    "growth_opportunity": 0.1,
+    "seasonality_index": 0.1,
+    "store_potential_score": 0.05,
+    "stock_capacity": 0.025,
+    "manpower_capacity": 0.025
+  }
+}

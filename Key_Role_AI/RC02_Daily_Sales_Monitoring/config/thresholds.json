@@ -1,0 +1,9 @@
+{
+  "status": "APPROVED_BY_USER",
+  "note": "Approved monitoring thresholds for RC02 Daily Sales Monitoring. Change only after explicit user approval. Values are percentages of target achievement.",
+  "thresholds": {
+    "on_track_min": 100.0,
+    "monitor_min": 90.0,
+    "warning_min": 75.0
+  }
+}

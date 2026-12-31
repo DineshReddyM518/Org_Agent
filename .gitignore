@@ -15,6 +15,7 @@ secrets/
 *.key
 
 # Runtime / business information (never commit)
+/data/
 Shared_Core/runtime/
 Shared_Core/data/*.db
 Shared_Core/data/*.sqlite*

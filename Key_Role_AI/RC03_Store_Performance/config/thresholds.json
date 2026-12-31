@@ -1,0 +1,10 @@
+{
+  "status": "EXAMPLE_ONLY_REQUIRES_USER_APPROVAL",
+  "note": "Illustrative thresholds for RC03 Store Performance. Change only after explicit user approval. Values are percentages of average store performance.",
+  "thresholds": {
+    "excellent_min": 100.0,
+    "good_min": 80.0,
+    "average_min": 60.0,
+    "poor_min": 40.0
+  }
+}
